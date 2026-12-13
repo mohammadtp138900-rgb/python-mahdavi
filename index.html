@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111713">
+  <meta name="description" content="نظرسنجی کلاس پایتون - Python Mahdavi">
+  <title>Python Mahdavi | نظرسنجی کلاس</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+  <div class="grain"></div>
+  <header class="topbar wrap">
+    <a class="brand" href="#" aria-label="Python Mahdavi">
+      <span class="brand-mark">P<span>.</span></span>
+      <span class="brand-name">PYTHON <b>MAHDAVI</b><small>LEARN • BUILD • CREATE</small></span>
+    </a>
+    <span class="edition"><i></i> CLASS POLL · 2026</span>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div class="eyebrow"><span></span> نظرسنجی رسمی کلاس</div>
+      <h1>قدم بعدی در<br><em>مسیر یادگیری</em></h1>
+      <p class="intro">برای هماهنگی جلسه‌ی آینده‌ی دوره پایتون، لطفاً نظر خودت رو ثبت کن.</p>
+      <div class="rule"><span>EST. FOR CURIOUS MINDS</span><span class="rule-line"></span><span>NO. 01</span></div>
+    </section>
+
+    <section class="poll-card">
+      <div class="card-head">
+        <div>
+          <div class="small-label">THE NEXT SESSION</div>
+          <h2>فردا کلاس برگزار شود؟</h2>
+        </div>
+        <div class="python-seal" aria-hidden="true">Py</div>
+      </div>
+      <p class="question">آیا برای شرکت در کلاس فردا از ساعت <strong>۱۲ ظهر تا ۶ عصر</strong> آمادگی دارید؟</p>
+      <div class="details">
+        <div><span class="detail-icon">◷</span><span><small>زمان کلاس</small><b>۱۲:۰۰ — ۱۸:۰۰</b></span></div>
+        <div><span class="detail-icon">▦</span><span><small>تاریخ برگزاری</small><b>۲۳ آذر ۱۴۰۵</b></span></div>
+        <div><span class="detail-icon">⌘</span><span><small>موضوع دوره</small><b>برنامه‌نویسی پایتون</b></span></div>
+      </div>
+
+      <div class="form-area" id="registration">
+        <div class="section-label"><span>01</span> مشخصات شرکت‌کننده</div>
+        <form id="vote-form">
+          <div class="name-fields">
+            <label>نام
+              <input id="first-name" name="firstName" autocomplete="given-name" maxlength="40" placeholder="نام شما" required>
+            </label>
+            <label>نام خانوادگی
+              <input id="last-name" name="lastName" autocomplete="family-name" maxlength="50" placeholder="نام خانوادگی شما" required>
+            </label>
+          </div>
+          <div class="section-label vote-label"><span>02</span> انتخاب پاسخ</div>
+          <div class="choices">
+            <button class="choice yes" type="submit" data-vote="yes">
+              <span class="choice-symbol">✓</span><span><b>بله، آمادگی دارم</b><small>در کلاس شرکت می‌کنم</small></span><span class="choice-arrow">←</span>
+            </button>
+            <button class="choice no" type="submit" data-vote="no">
+              <span class="choice-symbol">—</span><span><b>خیر، آمادگی ندارم</b><small>امکان حضور ندارم</small></span><span class="choice-arrow">←</span>
+            </button>
+          </div>
+        </form>
+        <p class="privacy-note">با ثبت رأی، نام شما برای جلوگیری از ثبت رأی تکراری استفاده می‌شود.</p>
+        <div id="status" class="status" role="status" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="results">
+      <div class="results-title"><div><div class="small-label">LIVE TALLY</div><h2>وضعیت نظرسنجی</h2></div><span class="live"><i></i> به‌روزرسانی آنلاین</span></div>
+      <div class="result-grid">
+        <div class="result-item"><span class="result-caption">موافق</span><strong id="yes-count">—</strong><div class="bar"><span id="yes-bar"></span></div></div>
+        <div class="result-item"><span class="result-caption">مخالف</span><strong id="no-count">—</strong><div class="bar"><span id="no-bar"></span></div></div>
+        <div class="result-total"><span>مجموع رأی‌ها</span><strong id="total-count">—</strong><small>رأی ثبت‌شده</small></div>
+      </div>
+      <p class="results-foot">نتایج پس از ثبت رأی شرکت‌کنندگان به‌روزرسانی می‌شود.</p>
+    </section>
+
+    <footer><span>© 2026 PYTHON MAHDAVI</span><span>BUILT FOR THE LOVE OF CODE</span></footer>
+  </main>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
