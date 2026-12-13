@@ -1,3 +1,1 @@
-window.SUPABASE_URL = "https://mxgzjjxjaobybnkaxrtc.supabase.co";
-
-window.SUPABASE_ANON_KEY = "کلید Publishable واقعی پروژه";
+window.SUPABASE_ANON_KEY = "sb_publishable_کلید_واقعی_تو";
